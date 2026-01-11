@@ -1,0 +1,5 @@
+para compilar los test voy a la carpeta build y ejecuto:
+cmake ..
+make 
+./runTests
+(recordar que antes de correr los tests hay que comentar todo el main del ej2.cpp en el src)
